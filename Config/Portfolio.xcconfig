@@ -1,0 +1,4 @@
+// Shared defaults for the portfolio build.
+GOOGLE_REVERSED_CLIENT_ID = com.example.onyx.signin
+SUPERWALL_PUBLIC_KEY =
+#include? "Local.xcconfig"

@@ -1,0 +1,47 @@
+# API Keys — never commit these
+Secrets.xcconfig
+GoogleService-Info.plist
+
+# Xcode
+*.xcuserstate
+xcuserdata/
+*.xccheckout
+*.moved-to-trash
+
+# macOS
+.DS_Store
+
+# Swift Package Manager
+.build/
+/.swiftpm
+
+# CocoaPods (if you ever add it)
+Pods/
+
+# Developer configuration and credentials
+Config/Local.xcconfig
+.firebaserc
+.env
+.env.*
+!.env.example
+.secret.local
+.runtimeconfig.json
+application_default_credentials.json
+*service-account*.json
+*serviceAccount*.json
+*firebase-adminsdk*.json
+*.p8
+*.p12
+*.pem
+*.key
+*.mobileprovision
+
+# Local dependencies, build products and diagnostics
+node_modules/
+DerivedData/
+build/
+.firebase/
+*.xcarchive
+*.xcresult
+*.log
+.Rhistory

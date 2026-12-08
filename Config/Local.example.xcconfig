@@ -1,0 +1,8 @@
+// Copy to Local.xcconfig and fill in values from your own development apps.
+GOOGLE_REVERSED_CLIENT_ID =
+SUPERWALL_PUBLIC_KEY =
+
+// Optional HTTPS links. Xcode expands $() to an empty string.
+// ONYX_SUPPORT_URL = https:/$()/example.org/support
+// ONYX_PRIVACY_URL = https:/$()/example.org/privacy
+// ONYX_TERMS_URL = https:/$()/example.org/terms
